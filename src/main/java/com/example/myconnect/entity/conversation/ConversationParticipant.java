@@ -1,7 +1,6 @@
 package com.example.myconnect.entity.conversation;
 
 import com.example.myconnect.entity.user.User;
-import com.example.myconnect.entity.conversation.Conversation;
 import jakarta.persistence.*;
 import lombok.Getter;
 import lombok.Setter;
